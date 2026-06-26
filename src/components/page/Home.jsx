@@ -121,6 +121,81 @@ export default function Home() {
           ))}
         </div>
       </section>
+
+      <section className="bg-white">
+        <div className="mx-auto grid max-w-screen-xl gap-10 px-4 py-14 sm:px-6 lg:grid-cols-2 lg:items-center lg:px-8">
+          <div>
+            <span className="text-sm font-semibold uppercase tracking-wide text-blue-600">
+              About Product
+            </span>
+            <h2 className="mt-3 text-3xl font-black leading-tight text-slate-950 sm:text-4xl">
+              Everyday essentials made with premium comfort.
+            </h2>
+            <p className="mt-5 max-w-xl text-base leading-7 text-slate-600">
+              Our products are selected for clean design, durable materials, and
+              easy everyday styling. From soft cotton basics to smart
+              accessories, every item is built to feel useful, polished, and
+              ready for daily wear.
+            </p>
+
+            <div className="mt-8 grid gap-4 sm:grid-cols-3">
+              <div className="rounded-lg border border-slate-200 p-5">
+                <p className="text-2xl font-black text-slate-950">100%</p>
+                <p className="mt-1 text-sm font-semibold text-slate-500">
+                  Quality checked
+                </p>
+              </div>
+              <div className="rounded-lg border border-slate-200 p-5">
+                <p className="text-2xl font-black text-slate-950">24h</p>
+                <p className="mt-1 text-sm font-semibold text-slate-500">
+                  Fast dispatch
+                </p>
+              </div>
+              <div className="rounded-lg border border-slate-200 p-5">
+                <p className="text-2xl font-black text-slate-950">30d</p>
+                <p className="mt-1 text-sm font-semibold text-slate-500">
+                  Easy returns
+                </p>
+              </div>
+            </div>
+
+            <a
+              href="#"
+              className="mt-8 inline-flex items-center justify-center rounded-lg bg-blue-700 px-5 py-3 text-sm font-black text-white transition hover:bg-slate-950"
+            >
+              Explore collection
+            </a>
+          </div>
+
+          <div className="grid gap-4 sm:grid-cols-2">
+            <div className="overflow-hidden rounded-lg bg-slate-100 sm:mt-10">
+              <img
+                src={image2}
+                alt="Premium product detail"
+                className="h-full min-h-72 w-full object-cover"
+              />
+            </div>
+            <div className="grid gap-4">
+              <div className="overflow-hidden rounded-lg bg-slate-100">
+                <img
+                  src={image3}
+                  alt="Minimal product styling"
+                  className="h-52 w-full object-cover"
+                />
+              </div>
+              <div className="rounded-lg bg-slate-950 p-6 text-white">
+                <p className="text-sm font-semibold uppercase tracking-wide text-blue-300">
+                  Customer favorite
+                </p>
+                <p className="mt-3 text-3xl font-black">4.9/5</p>
+                <p className="mt-2 text-sm leading-6 text-slate-300">
+                  Loved for fit, finish, and everyday value.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
   );
 }

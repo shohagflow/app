@@ -10,7 +10,7 @@ createRoot(document.getElementById('root')).render(
   <StrictMode>
     <Header />
     <Home />
-    <ProductDetails />
+    <ProductDetails/>
     <Footer />
   </StrictMode>,
 )
